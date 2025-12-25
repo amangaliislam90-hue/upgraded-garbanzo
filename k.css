@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #ffc0cb, #ffb6c1, #ff99cc, #ff66b2);
+  color: #fff;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+header {
+  padding: 50px 20px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 40px #ffb6c1;
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(10px);
+}
+
+header h1 {
+  font-size: 2.5em;
+  text-shadow: 0 0 25px #ff66b2, 0 0 45px #ff99cc;
+  animation: glow 3s infinite ease-in-out;
+}
+
+.subtitle {
+  font-size: 1.2em;
+  color: #ffe6f2;
+}
+
+.royal-couple {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 20px;
+}
+
+.royal-couple div {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 20px;
+  width: 280px;
+  box-shadow: 0 0 30px #ffb6c1;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.royal-couple div:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 40px #fff;
+}
+
+.royal-couple img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+
+.royal-couple h2 {
+  color: #ffe6f2;
+  font-size: 1.5em;
+}
+
+.love-story {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 60px 20px;
+  box-shadow: 0 0 30px #ff85c1;
+}
+
+.love-story p {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 1.1em;
+  line-height: 1.6em;
+  color: #fff0f5;
+}
+
+.gallery {
+  padding: 60px 20px;
+}
+
+.girls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.girl {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  width: 220px;
+  padding: 15px;
+  box-shadow: 0 0 25px #ffb6c1;
+  transition: all 0.3s ease;
+}
+
+.girl:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px #fff;
+}
+
+.girl img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+
+footer {
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 -5px 20px #ffb6c1;
+  color: #ffe6f2;
+  font-size: 0.9em;
+}
+
+@keyframes glow {
+  0%, 100% { text-shadow: 0 0 25px #ff66b2, 0 0 45px #ff99cc; }
+  50% { text-shadow: 0 0 35px #fff, 0 0 60px #ff85c1; }
+}
